@@ -29,7 +29,7 @@ async def upload_data(project_id: str, file:UploadFile, app_settings: Settings =
                 }
         )
     project_dir_path = ProjectController().get_project_path(project_id=project_id)
-    file_path = data_controller.get_unique_filename(filename=file.filename, project_id=project_id)
+    file_path,file_id = data_controller.get_unique_filepath(filename=file.filename, project_id=project_id)
 
 
     try:
@@ -50,7 +50,7 @@ async def upload_data(project_id: str, file:UploadFile, app_settings: Settings =
         
         content={
             "message": ResponseEnums.FILE_UPLOAD_SUCCESS.value,
-            "file_path": file_path
+            "file_id": file_id
             }
 
     )
