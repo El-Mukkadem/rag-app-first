@@ -7,3 +7,4 @@ class ResponseEnums(Enum):
     FILE_SIZE_EXCEEDED = "File size exceeded"
     FILE_UPLOAD_FAILED = "File upload failed"
     FILE_UPLOAD_SUCCESS = "File uploaded successfully"
+    PROCESSING_FAILED = "File processing failed"
